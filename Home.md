@@ -6,6 +6,30 @@
 **Prello**는 trello를 벤치마킹한 일정관리 웹 애플리케이션으로<br/>사용자에게 워크스페이스 관리⋅ 보드 관리 ⋅ 카드 및 아이템 관리를 통한 일정 관리 플랫폼을 제공합니다.<br/>
 </div>
 
+## Skill Stack
+• ⚡ [React](https://ko.reactjs.org/) for Static Site Generator
+
+• 🔥 Type checking [TypeScript](https://www.typescriptlang.org/)
+
+• 💖 Code Formatter with [Prettier](https://prettier.io/) and [Eslint](https://eslint.org/)
+
+• 🦊 [Husky](https://typicode.github.io/husky/#/) for Git Hooks
+
+• 🚓 Lint git commit with [Commitlint](https://commitlint.js.org/#/)
+
+• 🦺 Unit Testing with [Jest](https://jestjs.io/docs/getting-started)
+
+• 🧪 E2E Testing with [Cypress](https://www.cypress.io/)
+
+• ✔️ Build with [Vite](https://vitejs.dev/)
+
+• 👩‍🎤 Writing css styles with JavaScript with [Emotion](https://emotion.sh/docs/introduction)
+
+• 📖 Frontend workshop for building UI components and pages in isolation with [Storybook](https://storybook.js.org/)
+
+•  🤓 API mocking of the next generation with [MSW](https://mswjs.io/)
+
+
 ## Team Member
 
 **선다혜**
