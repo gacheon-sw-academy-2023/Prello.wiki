@@ -6,7 +6,7 @@
 **Prello**는 trello를 벤치마킹한 일정관리 웹 애플리케이션으로<br/>사용자에게 워크스페이스 관리⋅ 보드 관리 ⋅ 카드 및 아이템 관리를 통한 일정 관리 플랫폼을 제공합니다.<br/>
 </div>
 
-## Skill Stack
+## Tools & Skills
 • ⚡ [React](https://ko.reactjs.org/) for Static Site Generator
 
 • 🔥 Type checking [TypeScript](https://www.typescriptlang.org/)
