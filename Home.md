@@ -3,16 +3,16 @@
 **Prello**는 Trello를 벤치마킹한 일정 관리 서비스입니다 <br/>
 ## Team Member
 
-### 선다혜
+**선다혜**
 
 > ✉️ 이메일 : [adad051111@gmail.com](mailto:adad051111@gmail.com)
 
 
-### 이슬이
+**이슬이**
 
 > ✉️ 이메일 : [iseuli713@gmail.com](mailto:iseuli713@gmail.com)
 
-### 조시연
+**조시연**
 
 > ✉️ 이메일 : [chosiyeonn@gmail.com](mailto:chosiyeonn@gmail.com)
 
