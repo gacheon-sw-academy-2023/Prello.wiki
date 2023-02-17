@@ -1,8 +1,6 @@
 # 📑 Document
 > 프로젝트를 진행하면서 기록한 문서 목록
 
-### List
-
 | Title  | Link |
 | ------------- | ------------- |
 | **스크럼 기록**  | [Notion](https://frost-range-c70.notion.site/b756739696f646c0a36c40b139655a11?v=d6aa1feff57c48b7b437e0698b741fba)  |
