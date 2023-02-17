@@ -23,10 +23,10 @@
 
 
 ## Document
-* [Document](https://github.com/gacheon-sw-academy-2023/Prello/wiki/Document)
+* [문서](https://github.com/gacheon-sw-academy-2023/Prello/wiki/Document)
 
 ## Main Feature
-* [Main Feature](https://github.com/gacheon-sw-academy-2023/Prello/wiki/MainFeature)
+* [주요 기능](https://github.com/gacheon-sw-academy-2023/Prello/wiki/Main-Feature)
 
 
 
